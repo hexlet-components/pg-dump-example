@@ -2,7 +2,8 @@
 # задаёт packageManager в package.json: pnpm сам переключается на неё и
 # записывает её в лок, поэтому здесь только мажор.
 [tools]
-betterleaks = "latest"
+# Закреплён мажор: во второй версии сменились параметры командной строки
+betterleaks = "2"
 "github:quarylabs/sqruff" = "latest"
 hadolint = "latest"
 hk = "2"
